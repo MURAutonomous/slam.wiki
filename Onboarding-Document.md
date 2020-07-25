@@ -12,4 +12,14 @@ The implementation of the SLAM algorithm is tightly coupled to the ROS environme
 * [cone_msg](https://github.com/MURDriverless/mur_common/blob/master/msg/cone_msg.msg) (custom - defined in the following section) 
 * [Pose](http://docs.ros.org/melodic/api/geometry_msgs/html/msg/Pose.html)
 
-### Structure of the come_msg
+### Structure of the cone_msg
+
+```
+# Ros header, contains time stamp and frame
+Header header
+# Array of values corresponding to 
+float32[] x
+float32[] y
+string[] colour
+string frame_id
+```
