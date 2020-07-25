@@ -1,0 +1,15 @@
+# SLAM Module documentation
+
+This document contains the basic information that should allow newcomers to become familiar with the MUR driverless slam package.
+
+The slam package is primarily developed by Jack McRobbie. It contains a ROS-melodic based implementation of ekf-slam. Currently the best resource I know of to study the implementation of this slam algorithm is _Probabilistic robotics_ (Sebastian Thrun, Dieter Fox, Wolfram Burgard). You should be able to find a copy online. Reading it is worth your time.
+
+## ROS integration
+
+The implementation of the SLAM algorithm is tightly coupled to the ROS environment. Some reworking would be required to make it run in an alternative framework. This ROS module makes use of a number of different ROS message types and configurations some are standard, some are not. 
+*The main ones are*
+* [PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud2.html)
+* [cone_msg](https://github.com/MURDriverless/mur_common/blob/master/msg/cone_msg.msg) (custom - defined in the following section) 
+* [Pose](http://docs.ros.org/melodic/api/geometry_msgs/html/msg/Pose.html)
+
+### Structure of the come_msg
