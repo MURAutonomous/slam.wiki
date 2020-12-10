@@ -1,8 +1,16 @@
 # SLAM Module documentation
+[SLAM demonstration](https://youtu.be/MLCrQq13dY8)
 
 This document contains the basic information that should allow newcomers to become familiar with the MUR driverless slam package.
 
 The slam package is primarily developed by Jack McRobbie. It contains a ROS-melodic based implementation of ekf-slam. Currently the best resource I know of to study the implementation of this slam algorithm is _Probabilistic robotics_ (Sebastian Thrun, Dieter Fox, Wolfram Burgard). You should be able to find a copy online. Reading it is worth your time.
+
+## Prerequisites for getting up to speed. 
+There are a few main things to get up to speed on. 
+1. c++ (I recommend accelerated c++ as a good textbook for getting started here, you should be able to find a copy online)
+2. ROS Learning ROS can be challenging for newcomers. Look at the tutorials and go through the installation process yourself. [ROS here](https://www.ros.org)
+3. Linux, Linux is the platform of choice for our application, being familiar with how to use the terminal is a must.  
+4. GIT - use of git is our tool for version controlling the software we write. You can use the command line, or a gui like [gitahead](https://gitahead.github.io/gitahead.com/). A tutorial for git can be found [here](https://rogerdudler.github.io/git-guide/) 
 
 ## ROS integration
 
@@ -39,3 +47,4 @@ The purpose of this repository is to track and generate maps of the cones that m
 
 ![SLam architecture](https://murdriverless.github.io/assets/img/slam/MUR-20D-ROS.png)
 
+Slam sits in the conceptual centre of the autonomous software, tieing together all of the sensor information and feeding it to the control and optimization modules in the system. 
