@@ -32,3 +32,10 @@ the repo should be set up as in a traditional ros workspace. Under the src direc
 * [mur_common](https://github.com/MURDriverless/mur_common) this is a dependency. 
 
 The workspace can then be built by using `catkin build` or `catkin_make`.   
+
+### SLAM itself
+
+The purpose of this repository is to track and generate maps of the cones that make up the track. While simultaneously keeping track of the vehicles location within that map hence, Simultaneous Localization and mapping -SLAM. The study of SLAM is quite diverse and employs a number of different methods that can be used to address this issue. A number of materials do a better job of introducing SLAM to the uninitiated than this on-boarding document will, so I wont attempt to reinvent the wheel. Instead I will discuss some of the specific implementation details for mur slam, its shortcomings, and direct you to underlying theory that will be useful for pulling everything together. 
+
+![SLam architecture](https://murdriverless.github.io/assets/img/slam/MUR-20D-ROS.png)
+
